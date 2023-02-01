@@ -4,6 +4,9 @@ Check currently selected branch
 Create a branch  
 ```git branch <branch name>```
 
+Create and step into a branch  
+```git checkout -b <branch name>```
+
 Specify the branch you want to work on  
 ```git checkout <branch name>```
 
