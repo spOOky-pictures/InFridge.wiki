@@ -1,5 +1,3 @@
-Description
-[Edit](https://trello.com/c/HElllIMw/37-common-workflow#)
 Check currently selected branch  
 ```git branch```
 
